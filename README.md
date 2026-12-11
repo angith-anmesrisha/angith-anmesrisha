@@ -48,6 +48,6 @@ I'm a Full Stack Developer from Kerala.
 </p>
 
 ### 📈 Contribution Activity.
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=angith-anmesrisha&theme=github_dark&timeZone=Asia/Kolkata)
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=angith-anmesrisha&theme=github_dark)
 
 ![Contribution Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=angith-anmesrisha&theme=github-compact&hide_border=true&area=true)
