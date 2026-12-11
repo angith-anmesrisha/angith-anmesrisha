@@ -49,4 +49,4 @@ I'm a Full Stack Developer from Kerala.
 
 ### 📈 Contribution Activity.
 
-![Metrics](https://metrics.lecoq.io/angith-anmesrisha?base=header,activity,community&base.indie=true&config.timezone=Asia/Kolkata&theme=github-dark)
+![Contribution Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=angith-anmesrisha&theme=github-compact&hide_border=true&area=true)
